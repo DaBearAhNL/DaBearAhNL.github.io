@@ -170,10 +170,7 @@ class KillBrick { // Killbrick Class
 
   iterate() { // Process of which a killbrick undergoes, warns -> can damage player -> dies.
     globalKillBrickCosmeticSettings.sfx.play();
-    waitFor(this.periods.warning)
-    .then(() => this.initiate())
-    .then(() => waitFor(this.periods.initiated))
-    .then(() => this.delete());
+    waitFor(this.periods.warning).then(() => this.initiate()).then(() => waitFor(this.periods.initiated)).then(() => this.delete());
   }
 
 }
